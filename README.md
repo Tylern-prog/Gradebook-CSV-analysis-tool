@@ -17,6 +17,9 @@ Given a CSV file formatted like the sample, it gives:
 
 # How to run
 g++ -Wall gradebook.cpp
+
 ./a.out file.csv 
+
 or
+
 ./a.out file.csv --top 2
